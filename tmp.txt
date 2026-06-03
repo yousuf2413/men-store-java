@@ -1,0 +1,37 @@
+I’m launching an online store dedicated to casual men’s clothing and need a complete e-commerce site built from the ground up. The look and feel should be clean, masculine, and easy to navigate on any device, with a smooth path from browsing to checkout.
+
+Core functions I must see live:
+• Shopping cart that updates in real time
+• Secure payment gateway (credit cards + wallet options)
+• Account sign-up with the ability to save a wishlist
+• Verified user reviews displayed on each product page
+• Interactive size guide to cut down on returns
+
+You’re free to propose the platform—Shopify, WooCommerce, custom Laravel, or another stack—as long as it supports quick product uploads, inventory tracking, discount codes, and basic SEO controls. Page speed, mobile responsiveness, and clean URL structures are non-negotiable.
+
+Acceptance criteria
+• All features above work flawlessly on Chrome, Safari, Edge, and Firefox (desktop & mobile)
+• Checkout passes test transactions without errors or security warnings
+• Admin panel allows me to add/edit products and view orders without touching code
+• Site scores 90+ on Google PageSpeed for both mobile and desktop
+
+Please factor in a brief hand-off session and concise documentation so I can manage daily operations once the site is live.
+
+==============================
+
+as a java developer I want to develop an online store dedicated to casual men’s clothing and need a complete e-commerce site built from the ground up. The look and feel should be clean, masculine, and easy to navigate on any device, with a smooth path from browsing to checkout.
+
+Core functions I must see live:
+• Shopping cart that updates in real time
+• Secure payment gateway (credit cards + wallet options)
+• Account sign-up with the ability to save a wishlist
+• Verified user reviews displayed on each product page
+• Interactive size guide to cut down on returns
+
+Acceptance criteria
+• All features above work flawlessly on Chrome, Safari, Edge, and Firefox (desktop & mobile)
+• Checkout passes test transactions without errors or security warnings
+• Admin panel allows me to add/edit products and view orders without touching code
+• Site scores 90+ on Google PageSpeed for both mobile and desktop
+
+Please provide the project code with the above functionalities.
