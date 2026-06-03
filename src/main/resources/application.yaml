@@ -1,0 +1,23 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/postgres
+    username: postgres
+    password: shaik123
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+    baseline-on-migrate: true
+jwt:
+  secret: 7b2c9f8d1e4a6b3c5d7f9a1e2b4c6d8f
+  expiration: 86400000
+  refresh:
+    expiration: 604800000
